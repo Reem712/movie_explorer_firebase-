@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "943653186287",
+    "project_id": "movie-app-9f834",
+    "storage_bucket": "movie-app-9f834.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:943653186287:android:438fe5c0a2726eaed6091a",
+        "android_client_info": {
+          "package_name": "com.example.statefulclickcounter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9IXflQBtrtPncglwSzCbU9luod8YfIrs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
